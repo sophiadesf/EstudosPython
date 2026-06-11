@@ -1,0 +1,108 @@
+---------------------------- Lista-------------------------------
+
+1)
+
+Lista = []
+for i in range (10):
+	Listar = int(input("Digite 10 números: "))
+	Lista.append(Listar)
+print(Lista)
+
+2)
+
+lista = []
+for i in range(15):
+	Listar = int(input("Digite 15 itens: "))
+	lista.append(Listar)
+print(lista)
+
+procurar = int(input("Digite o item que quer pesquisar: "))
+if  procurar in lista:
+	print("sim, nós temos esse item")
+else:
+	print("não temos esse item")
+
+
+3)
+
+num = []
+for i in range (10):
+	notas = float(input("Digite as notas: "))
+	num.append(notas)
+print(num)
+
+media = sum(num)/10
+maior = max(num)
+menor = min(num)
+maior29 = 0
+for nota in num:
+	if nota > 29
+	maior29 = maior29 + 1
+print(f"A média é {media}, a menor nota é {menor}, 
+maior nota {maior} e os números maiores que 29 são {maior29})
+
+
+
+
+----------------------- dicionario-----------------------------
+
+1)
+
+dici_vazio = {
+
+	}
+
+
+2 e 3)
+
+dici = {
+		"Sophia": [18, "Campinas"],
+		"Andre": [19, "Minas"],
+		"Eloisa": [14, "São Paulo"]
+	}
+
+if nome_buscar in dici:
+	dados = dici[nome_buscar]
+	idade = dados[0]
+	print(f"O nome é: {nome_buscar} e a idade {idade}")
+else:
+	print("Não temos esse dado")
+
+
+4)
+
+dici = {
+		"Sophia": [18, "Campinas"],
+		"Andre": [19, "Minas"],
+		"Eloisa": [14, "São Paulo"]
+	}
+
+
+nome_novo = int(input("Digite um novo nome: "))
+if nome novo in dici:
+	nova_idade = int(input("Digite uma nova idade: "))
+	nova_cidade= int(input("Digite uma nova cidade: "))
+
+	dici.update({nome novo: [nova_idade, nova_cidade]})
+else:
+	print("Não temos esses dados no dicionario)
+print(f"Esse é o dicionário atualizado {dici}")
+
+
+
+5)
+
+estoque = {
+		"celular": 15,
+		"Notebook": 8,
+		"Tablet": 12,
+		"Fone": 50,
+		}
+pesquisa = input ("Digite o que você procura")
+
+quantidade = estoque.get(pesquisa, "produto não cadastrado")
+print(quantidade)
+
+
+6)
+
